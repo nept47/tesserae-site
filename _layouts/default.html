@@ -74,6 +74,10 @@
 {% include lang-css.html %}
   footer .wrap { border-top: 1px solid var(--border); padding-top: 20px; padding-bottom: 28px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   footer nav a { color: var(--accent); font-weight: 600; font-size: 13px; }
+  footer .left { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  footer .ato { display: inline-flex; opacity: .8; transition: opacity .15s; }
+  footer .ato:hover, footer .ato:focus-visible { opacity: 1; }
+  footer .ato img { display: block; }
   footer nav a[aria-current] { color: var(--fg); }
 
   @media (max-width: 520px) {
@@ -119,7 +123,7 @@
 </main>
 
 <footer><div class="wrap">
-  <span>© 2026 Tesserae</span>
+  <div class="left"><span>© 2026 Tesserae</span>{% include alternativeto.html %}</div>
   <nav aria-label="Legal"><a href="/privacy"{% if page.ref == "privacy" %} aria-current="page"{% endif %}>{{ t.privacy }}</a><a href="/terms"{% if page.ref == "terms" %} aria-current="page"{% endif %}>{{ t.terms }}</a><a href="/refund"{% if page.ref == "refund" %} aria-current="page"{% endif %}>{{ t.refunds }}</a><a href="{{ del }}"{% if page.ref == "delete-account" %} aria-current="page"{% endif %}>{{ t.delete_account }}</a></nav>
 </div></footer>
 </body>
