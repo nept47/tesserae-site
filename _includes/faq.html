@@ -1,0 +1,14 @@
+{%- comment -%}
+  The questions of a FAQ page (nept47/Tesserae#509), from its front matter: faq = groups of { h, items: { id, q, a } }, a in HTML.
+  The same text goes into FAQPage structured data (JSON-LD), a data block that never runs, so the CSP needs no hash for it.
+{%- endcomment -%}
+{% for g in page.faq %}
+<h2>{{ g.h }}</h2>
+{% for f in g.items %}<h3 id="{{ f.id }}">{{ f.q }}</h3>
+{{ f.a }}
+{% endfor %}{% endfor %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": {{ page.lang | jsonify }}, "mainEntity": [{% for g in page.faq %}{% for f in g.items %}
+  {"@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ f.a | strip | replace: 'href="/', 'href="https://tesserae.nept47.dev/' | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}{% unless forloop.last %},{% endunless %}{% endfor %}
+]}
+</script>

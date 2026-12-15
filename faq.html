@@ -1,0 +1,78 @@
+---
+ref: faq
+kicker: Help
+title: "Tesserae FAQ · Loyalty cards on your phone and watch"
+description: "How to keep loyalty cards on your Android phone, show them on a Garmin watch and share them with your family. Short answers about Tesserae."
+h1: Questions about Tesserae
+lead: "Short answers about keeping your loyalty cards on your phone, your watch and with your household. Missing a question? Ask us below."
+faq:
+  - h: Getting started
+    items:
+      - id: phone
+        q: How do I keep my loyalty cards on my phone?
+        a: >-
+          <p>Install Tesserae from Google Play (free, Android 7.0 or newer). Tap <strong>+</strong> and search for your store: Tesserae knows more than 500 stores in 42 countries, with their logo and colours. Then tap <strong>Scan barcode</strong> and point the camera at the card, or type the number printed under the barcode. Each card shows as a tile with its store's logo, ready to tap.</p>
+      - id: screenshot
+        q: Can I add a card from a screenshot?
+        a: >-
+          <p>Yes. On the card form, tap <strong>Read from a picture</strong> and pick a screenshot or photo of the barcode. Tesserae reads the number and barcode type on your phone. The picture isn't kept or uploaded.</p>
+      - id: custom
+        q: What if my store isn't in the list?
+        a: >-
+          <p>Tap <strong>Add custom card</strong>. Any barcode works, and you can give the card its own colour and pattern. Tell us the store at <a href="mailto:tesserae.support@gmail.com">tesserae.support@gmail.com</a> and we'll add it in a coming release.</p>
+      - id: account
+        q: Do I need an account?
+        a: >-
+          <p>No. Everything works without one, and then your cards never leave your phone. You only sign in, with Google, to share cards with your household or to have them on a second phone.</p>
+      - id: offline
+        q: Does it work without internet?
+        a: >-
+          <p>Yes. Your cards are stored on the phone, and showing a barcode never uses the network. No signal in the basement supermarket? It still works.</p>
+      - id: other-app
+        q: Can I move my cards from another app?
+        a: >-
+          <p>Most card apps can't export their cards, so you add each one again. It's quick: take a screenshot of the card in the old app and use <strong>Read from a picture</strong>. Coming from Stocard? <a href="/switch-from-stocard">Here's a step-by-step guide</a>.</p>
+      - id: new-phone
+        q: How do I move my cards to a new phone?
+        a: >-
+          <p>Sign in with Google on both phones and your cards come along. Without an account, go to <strong>Settings</strong> › <strong>Export cards</strong>, send the file to your new phone and open it there with Tesserae.</p>
+  - h: At the till
+    items:
+      - id: scan
+        q: Will the barcode scan at the till?
+        a: >-
+          <p>Tesserae draws the barcode itself, black on white with the margins scanners need, even in dark mode, and turns the screen to full brightness. The number is shown under it in large digits, in case the cashier wants to type it. It supports EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39, ITF, QR, PDF417, Aztec and DataMatrix.</p>
+      - id: fast
+        q: How do I find the right card quickly?
+        a: >-
+          <p>The cards you use most come first, and you can pin your favourites to the top. Abroad, the cards of the country you're in move up. There's a search bar, and home screen widgets and shortcuts open a card in one tap, without opening the app first.</p>
+  - h: Family and watch
+    items:
+      - id: family
+        q: How do I share loyalty cards with my family?
+        a: >-
+          <p>Create a Shared Space and invite your household with a code, a QR code or a link. When someone adds a card to it, everyone in it has that card on their phone. Your personal cards stay yours. Creating a Shared Space needs the one-time €2.99 Household unlock; the people you invite join for free.</p>
+      - id: garmin
+        q: Can I use my loyalty cards on my Garmin watch?
+        a: >-
+          <p>Yes. Install the free Tesserae app on your watch from the <a href="https://apps.garmin.com/apps/748d46a9-a20c-43f4-ba4c-4981a97d9627">Connect IQ Store</a>, then in the phone app tap <strong>Settings</strong> › <strong>Send to Garmin watch</strong> and choose your pinned cards or all of them (up to 50). The cards stay on the watch, so you can leave your phone at home. The watch shows EAN-13, EAN-8, UPC-A, Code 128 and QR barcodes; for other types it shows the number. It runs on many recent Fenix, Epix, Forerunner, Venu and Vivoactive models.</p>
+      - id: iphone
+        q: Is there an iPhone version?
+        a: >-
+          <p>No. Tesserae is for Android phones, and for Garmin watches through the phone.</p>
+  - h: Cost and privacy
+    items:
+      - id: free
+        q: Is Tesserae free?
+        a: >-
+          <p>Yes. Adding and showing cards, widgets and the watch app are free, with no ads and no subscription. Only creating a Shared Space costs something: a one-time €2.99 Household unlock. Changed your mind? <a href="/refund">You get your money back within 14 days</a>.</p>
+      - id: privacy
+        q: Is my data safe?
+        a: >-
+          <p>Tesserae has no ads and no tracking or analytics tools. Without an account, your cards stay on your phone. When you share cards, our server in Europe keeps only your first name, no email address, and stores your card names and numbers encrypted. <a href="/privacy">Read the privacy policy</a>.</p>
+---
+{% assign t = site.data.i18n[page.lang] %}
+<h1>{{ page.h1 }}</h1>
+<p class="lead">{{ page.lead }}</p>
+{% include play-cta.html %}
+{% include faq.html %}

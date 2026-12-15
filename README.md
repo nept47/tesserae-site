@@ -8,6 +8,7 @@ The Tesserae website, https://tesserae.nept47.dev (GitHub Pages, Jekyll).
 - Home page and Delete account are translated. Privacy, Terms and Refunds are English only, with a note in the visitor's language.
 - Strings: `_data/i18n/<lang>.yml` (same keys in every file). The home page is `_layouts/home.html`; `index.html` and `<lang>/index.html` only set `lang`.
 - Switching from Stocard (nept47/Tesserae#507): `switch-from-stocard.md` and `<lang>/switch-from-stocard.md`; the drawn steps are `_includes/switch-steps.html` (app words in the `mock_*` strings, the app's own translations), the Play button `_includes/play-cta.html`. Linked from every footer and the "More about Tesserae" cards.
+- FAQ (nept47/Tesserae#509): `faq.html` and `<lang>/faq.html`. The questions sit in each page's front matter (`faq`: groups of `id`, `q`, `a`, the answer in HTML) and `_includes/faq.html` shows them and writes the same text as FAQPage structured data (JSON-LD). Keep answers true to the app's `docs/SPEC.md`; a question's `id` is the same in every language, so `/faq#garmin` works everywhere. Linked from every footer and the "More about Tesserae" cards.
 - Delete account: `delete-account.md` and `<lang>/delete-account.md`. A page's translations share its `ref`, which gives the switcher and `hreflang` links.
 - `/join/` stays one page (the app's invite links can't change) and translates itself from the JSON in it.
 - The language: `?lang=xx` from the switcher, remembered in the browser; else the browser's language. Only `/` redirects.
