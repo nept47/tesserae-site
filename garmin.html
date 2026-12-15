@@ -1,0 +1,67 @@
+---
+ref: garmin
+kicker: Garmin watch
+title: "Loyalty cards on your Garmin watch · Tesserae"
+description: "Show your loyalty cards on your Garmin watch and let the till scan them, phone in your pocket or at home. Free Connect IQ app for Fenix, Epix, Forerunner, Venu."
+h1: Your loyalty cards on your Garmin watch
+lead: "Leave your phone in your pocket, or at home. Tesserae sends your loyalty cards to your Garmin watch, and the till scans the barcode right off your wrist."
+faq:
+  - h: Questions
+    items:
+      - id: till
+        q: Can a till really scan a watch screen?
+        a: >-
+          <p>Yes. Tills have scanned Tesserae on an Epix 2. The watch draws the barcode black on white at full brightness. Hold it flat, close to the scanner. If a scanner won't read it, the number is right under the barcode for the cashier to type.</p>
+      - id: phone
+        q: Do I need my phone at the till?
+        a: >-
+          <p>No. You need an Android phone with Tesserae and Garmin Connect to send the cards. After that they're stored on the watch and work with the phone off or at home.</p>
+      - id: cost
+        q: Does it cost anything?
+        a: >-
+          <p>No. The watch app and the phone app are free, with no ads. Tesserae on the phone works without an account, and sending cards to the watch doesn't need one either.</p>
+      - id: other-watches
+        q: Is there an app for Apple Watch or Wear OS?
+        a: >-
+          <p>No. Tesserae is for Android phones and Garmin watches.</p>
+---
+{% assign t = site.data.i18n[page.lang] %}
+<h1>{{ page.h1 }}</h1>
+<p class="lead">{{ page.lead }}</p>
+{% include garmin-cta.html %}
+{% include garmin-watch.html %}
+
+<h2>How it works</h2>
+<ol>
+<li>Install Tesserae on your Android phone and add your cards.</li>
+<li>Install the free <strong>Tesserae</strong> app on your watch from the Connect IQ Store, in the Garmin Connect app.</li>
+<li>In Tesserae on your phone, tap <strong>Settings</strong> › <strong>Send to Garmin watch</strong> and choose <strong>Pinned cards</strong> or <strong>All cards</strong>.</li>
+</ol>
+<p>At the till, open Tesserae on the watch and pick a card. Its barcode fills the screen, with the card's name above and the number below. Up and down flip to the next card.</p>
+
+<h2>What you get</h2>
+<ul>
+<li><strong>No phone needed at the till.</strong> Up to 50 cards are stored on the watch itself.</li>
+<li><strong>Always up to date.</strong> Once you've sent your cards, Tesserae sends them again by itself whenever they change, while it's open on your phone.</li>
+<li><strong>Your order.</strong> Your pinned cards come first, in the order you gave them. With All cards, the ones you use most follow.</li>
+<li><strong>No account, no server.</strong> The cards go from your phone to the watch over Bluetooth, through Garmin Connect.</li>
+<li><strong>The common barcodes.</strong> The watch draws EAN-13, EAN-8, UPC-A, Code 128 and QR codes. For other types, or a barcode too long for the screen, it shows the number to type in.</li>
+</ul>
+
+<h2>Which watches</h2>
+<p>Garmin watches with Connect IQ 3.2 or newer and a colour screen of 260 pixels or more:</p>
+<ul>
+<li><strong>Fenix</strong> 6 Pro, 6X Pro, 7, 7 Pro, 7X, 8, 9 and Fenix E</li>
+<li><strong>Epix</strong> 2 and Epix Pro</li>
+<li><strong>Forerunner</strong> 165, 170, 255, 265, 570, 955, 965 and 970</li>
+<li><strong>Venu</strong>, Venu 2, 2 Plus, 3, 3S, 4 and X1</li>
+<li><strong>Vivoactive</strong> 4, 5 and 6</li>
+<li><strong>MARQ</strong> Gen 2 and Gen 3, <strong>Enduro</strong> 3 and 4, <strong>Descent</strong> Mk2, Mk3 and G2, <strong>D2</strong> Mach 1 and Mach 2</li>
+<li><strong>Instinct</strong> 3 AMOLED and Instinct Crossover AMOLED, <strong>Approach</strong> S70 and S72</li>
+</ul>
+<p>Tried on a real Epix 2 and Fenix 6 Pro. The Connect IQ Store shows whether your model is supported.</p>
+
+{% include faq.html %}
+
+<h2>Ready?</h2>
+{% include garmin-cta.html %}

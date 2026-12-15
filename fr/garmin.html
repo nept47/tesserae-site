@@ -1,0 +1,68 @@
+---
+lang: fr
+ref: garmin
+kicker: Montre Garmin
+title: "Vos cartes de fidélité sur votre montre Garmin · Tesserae"
+description: "Affichez vos cartes de fidélité sur votre montre Garmin et faites-les scanner en caisse, téléphone en poche ou à la maison. Appli Connect IQ gratuite."
+h1: Vos cartes de fidélité sur votre montre Garmin
+lead: "Laissez le téléphone dans la poche, ou à la maison. Tesserae envoie vos cartes de fidélité sur votre montre Garmin, et la caisse scanne le code-barres directement à votre poignet."
+faq:
+  - h: Questions
+    items:
+      - id: till
+        q: Une caisse peut-elle vraiment scanner l’écran d’une montre ?
+        a: >-
+          <p>Oui. Des caisses ont scanné Tesserae sur une Epix 2. La montre affiche le code-barres noir sur blanc, à pleine luminosité. Tenez-la à plat, près du lecteur. Si un lecteur ne le lit pas, le numéro est juste sous le code-barres pour que la caisse le saisisse.</p>
+      - id: phone
+        q: Ai-je besoin de mon téléphone en caisse ?
+        a: >-
+          <p>Non. Il faut un téléphone Android avec Tesserae et Garmin Connect pour envoyer les cartes. Ensuite, elles sont sur la montre et marchent téléphone éteint ou resté à la maison.</p>
+      - id: cost
+        q: Est-ce payant ?
+        a: >-
+          <p>Non. L’appli de la montre et celle du téléphone sont gratuites, sans pub. Tesserae fonctionne sans compte sur le téléphone, et l’envoi vers la montre n’en demande pas non plus.</p>
+      - id: other-watches
+        q: Existe-t-il une appli pour Apple Watch ou Wear OS ?
+        a: >-
+          <p>Non. Tesserae est fait pour les téléphones Android et les montres Garmin.</p>
+---
+{% assign t = site.data.i18n[page.lang] %}
+<h1>{{ page.h1 }}</h1>
+<p class="lead">{{ page.lead }}</p>
+{% include garmin-cta.html %}
+{% include garmin-watch.html %}
+
+<h2>Comment ça marche</h2>
+<ol>
+<li>Installez Tesserae sur votre téléphone Android et ajoutez vos cartes.</li>
+<li>Installez l’appli gratuite <strong>Tesserae</strong> sur votre montre depuis le Connect IQ Store, dans l’appli Garmin Connect.</li>
+<li>Dans Tesserae sur le téléphone, allez dans <strong>Paramètres</strong> › <strong>Envoyer à la montre Garmin</strong> et choisissez <strong>Cartes épinglées</strong> ou <strong>Toutes les cartes</strong>.</li>
+</ol>
+<p>En caisse, ouvrez Tesserae sur la montre et choisissez une carte. Son code-barres remplit l’écran, avec le nom de la carte au-dessus et le numéro en dessous. Haut et bas passent à la carte suivante.</p>
+
+<h2>Ce que vous obtenez</h2>
+<ul>
+<li><strong>Pas besoin du téléphone en caisse.</strong> Jusqu’à 50 cartes sont enregistrées sur la montre elle-même.</li>
+<li><strong>Toujours à jour.</strong> Une fois vos cartes envoyées, Tesserae les renvoie tout seul dès qu’elles changent, tant qu’il est ouvert sur le téléphone.</li>
+<li><strong>Votre ordre.</strong> Vos cartes épinglées passent en premier, dans l’ordre que vous avez choisi. Avec Toutes les cartes, celles que vous utilisez le plus suivent.</li>
+<li><strong>Sans compte, sans serveur.</strong> Les cartes vont du téléphone à la montre en Bluetooth, via Garmin Connect.</li>
+<li><strong>Les codes-barres courants.</strong> La montre dessine les codes EAN-13, EAN-8, UPC-A, Code 128 et QR. Pour les autres types, ou un code trop long pour l’écran, elle affiche le numéro à saisir.</li>
+</ul>
+
+<h2>Quelles montres</h2>
+<p>Les montres Garmin avec Connect IQ 3.2 ou plus récent et un écran couleur de 260 pixels ou plus :</p>
+<ul>
+<li><strong>Fenix</strong> 6 Pro, 6X Pro, 7, 7 Pro, 7X, 8, 9 et Fenix E</li>
+<li><strong>Epix</strong> 2 et Epix Pro</li>
+<li><strong>Forerunner</strong> 165, 170, 255, 265, 570, 955, 965 et 970</li>
+<li><strong>Venu</strong>, Venu 2, 2 Plus, 3, 3S, 4 et X1</li>
+<li><strong>Vivoactive</strong> 4, 5 et 6</li>
+<li><strong>MARQ</strong> Gen 2 et Gen 3, <strong>Enduro</strong> 3 et 4, <strong>Descent</strong> Mk2, Mk3 et G2, <strong>D2</strong> Mach 1 et Mach 2</li>
+<li><strong>Instinct</strong> 3 AMOLED et Instinct Crossover AMOLED, <strong>Approach</strong> S70 et S72</li>
+</ul>
+<p>Testé sur une vraie Epix 2 et une Fenix 6 Pro. Le Connect IQ Store indique si votre modèle est pris en charge.</p>
+
+{% include faq.html %}
+
+<h2>Prêt à essayer ?</h2>
+{% include garmin-cta.html %}
