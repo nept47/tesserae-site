@@ -72,6 +72,8 @@ help_subject: Frage zu Tesserae
 # Switching from Stocard page (nept47/Tesserae#507); mock_* are the app's own words for the drawn steps
 switch: "Wechsel von Stocard?"
 switch_s: "Deine Karten in ein paar Minuten umziehen"
+faq: "FAQ"
+faq_s: "Kurze Antworten zur App"
 mock_shot: "Screenshot gespeichert"
 mock_add_card: "Karte hinzufügen"
 mock_custom: "Eigene Karte hinzufügen"
