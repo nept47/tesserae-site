@@ -7,6 +7,7 @@ The Tesserae website, https://tesserae.nept47.dev (GitHub Pages, Jekyll).
 - English at `/`, the others in folders: `/fr/`, `/es/`, `/de/`, `/nl/`, `/it/`, `/el/` (order in `_config.yml`, `languages`).
 - Home page and Delete account are translated. Privacy, Terms and Refunds are English only, with a note in the visitor's language.
 - Strings: `_data/i18n/<lang>.yml` (same keys in every file). The home page is `_layouts/home.html`; `index.html` and `<lang>/index.html` only set `lang`.
+- Switching from Stocard (nept47/Tesserae#507): `switch-from-stocard.md` and `<lang>/switch-from-stocard.md`; the drawn steps are `_includes/switch-steps.html` (app words in the `mock_*` strings, the app's own translations), the Play button `_includes/play-cta.html`. Linked from every footer and the "More about Tesserae" cards.
 - Delete account: `delete-account.md` and `<lang>/delete-account.md`. A page's translations share its `ref`, which gives the switcher and `hreflang` links.
 - `/join/` stays one page (the app's invite links can't change) and translates itself from the JSON in it.
 - The language: `?lang=xx` from the switcher, remembered in the browser; else the browser's language. Only `/` redirects.

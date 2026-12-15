@@ -69,6 +69,17 @@ delete_s: "Από την εφαρμογή ή με email"
 help_p: "Έχετε κι άλλη ερώτηση; Ένας άνθρωπος διαβάζει κάθε email."
 help_btn: Email στην υποστήριξη
 help_subject: Ερώτηση για το Tesserae
+# Switching from Stocard page (nept47/Tesserae#507); mock_* are the app's own words for the drawn steps
+switch: "Φεύγετε από το Stocard;"
+switch_s: "Μεταφέρετε τις κάρτες σας σε λίγα λεπτά"
+mock_shot: "Το στιγμιότυπο αποθηκεύτηκε"
+mock_add_card: "Προσθήκη κάρτας"
+mock_custom: "Προσθήκη άλλης κάρτας"
+mock_save: "Αποθ."
+mock_number: "Αριθμός"
+mock_scan: "Σάρωση κωδικού"
+mock_picture: "Ανάγνωση από εικόνα"
+mock_or_type: "ή πληκτρολογήστε τον"
 # Strings the home page's script puts in (stats.json numbers)
 js:
   under_100: Κάτω από 100

@@ -69,6 +69,17 @@ delete_s: "Desde la app o por correo"
 help_p: "¿Alguna pregunta más? Una persona lee cada correo."
 help_btn: Escribir a soporte
 help_subject: Pregunta sobre Tesserae
+# Switching from Stocard page (nept47/Tesserae#507); mock_* are the app's own words for the drawn steps
+switch: "¿Vienes de Stocard?"
+switch_s: "Pasa tus tarjetas en unos minutos"
+mock_shot: "Captura guardada"
+mock_add_card: "Añadir tarjeta"
+mock_custom: "Añadir otra tarjeta"
+mock_save: "Guardar"
+mock_number: "Número"
+mock_scan: "Escanear código de barras"
+mock_picture: "Leer de una imagen"
+mock_or_type: "o escríbelo"
 # Strings the home page's script puts in (stats.json numbers)
 js:
   under_100: Menos de 100
