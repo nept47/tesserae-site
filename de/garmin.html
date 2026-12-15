@@ -1,0 +1,68 @@
+---
+lang: de
+ref: garmin
+kicker: Garmin-Uhr
+title: "Kundenkarten auf deiner Garmin-Uhr · Tesserae"
+description: "Zeig deine Kundenkarten auf der Garmin-Uhr und lass sie an der Kasse scannen, das Handy in der Tasche oder zu Hause. Kostenlose Connect-IQ-App."
+h1: Deine Kundenkarten auf deiner Garmin-Uhr
+lead: "Lass das Handy in der Tasche, oder gleich zu Hause. Tesserae schickt deine Kundenkarten auf deine Garmin-Uhr, und die Kasse scannt den Barcode direkt am Handgelenk."
+faq:
+  - h: Fragen
+    items:
+      - id: till
+        q: Kann eine Kasse wirklich einen Uhren-Bildschirm scannen?
+        a: >-
+          <p>Ja. Kassen haben Tesserae auf einer Epix 2 gescannt. Die Uhr zeigt den Barcode schwarz auf weiß bei voller Helligkeit. Halte sie flach und nah an den Scanner. Liest ein Scanner ihn nicht, steht die Nummer direkt darunter, zum Eintippen an der Kasse.</p>
+      - id: phone
+        q: Brauche ich mein Handy an der Kasse?
+        a: >-
+          <p>Nein. Zum Senden der Karten brauchst du ein Android-Handy mit Tesserae und Garmin Connect. Danach liegen sie auf der Uhr und funktionieren auch, wenn das Handy aus oder zu Hause ist.</p>
+      - id: cost
+        q: Kostet das etwas?
+        a: >-
+          <p>Nein. Die Uhr-App und die Handy-App sind kostenlos, ohne Werbung. Tesserae läuft auf dem Handy ohne Konto, und auch zum Senden an die Uhr brauchst du keins.</p>
+      - id: other-watches
+        q: Gibt es eine App für Apple Watch oder Wear OS?
+        a: >-
+          <p>Nein. Tesserae gibt es für Android-Handys und Garmin-Uhren.</p>
+---
+{% assign t = site.data.i18n[page.lang] %}
+<h1>{{ page.h1 }}</h1>
+<p class="lead">{{ page.lead }}</p>
+{% include garmin-cta.html %}
+{% include garmin-watch.html %}
+
+<h2>So geht’s</h2>
+<ol>
+<li>Installiere Tesserae auf deinem Android-Handy und füge deine Karten hinzu.</li>
+<li>Installiere die kostenlose App <strong>Tesserae</strong> aus dem Connect IQ Store auf deiner Uhr, in der Garmin-Connect-App.</li>
+<li>Tippe in Tesserae auf dem Handy auf <strong>Einstellungen</strong> › <strong>An Garmin-Uhr senden</strong> und wähle <strong>Angeheftete Karten</strong> oder <strong>Alle Karten</strong>.</li>
+</ol>
+<p>An der Kasse öffnest du Tesserae auf der Uhr und wählst eine Karte. Ihr Barcode füllt den Bildschirm, mit dem Namen der Karte darüber und der Nummer darunter. Hoch und runter blättern zur nächsten Karte.</p>
+
+<h2>Was du bekommst</h2>
+<ul>
+<li><strong>Kein Handy an der Kasse nötig.</strong> Bis zu 50 Karten liegen auf der Uhr selbst.</li>
+<li><strong>Immer aktuell.</strong> Hast du deine Karten einmal gesendet, schickt Tesserae sie von selbst neu, sobald sie sich ändern, solange es auf dem Handy offen ist.</li>
+<li><strong>Deine Reihenfolge.</strong> Deine angehefteten Karten kommen zuerst, in deiner Reihenfolge. Bei Alle Karten folgen die, die du am meisten nutzt.</li>
+<li><strong>Kein Konto, kein Server.</strong> Die Karten gehen per Bluetooth vom Handy auf die Uhr, über Garmin Connect.</li>
+<li><strong>Die üblichen Barcodes.</strong> Die Uhr zeichnet EAN-13, EAN-8, UPC-A, Code 128 und QR-Codes. Bei anderen Typen, oder einem Barcode, der zu lang für den Bildschirm ist, zeigt sie die Nummer zum Eintippen.</li>
+</ul>
+
+<h2>Welche Uhren</h2>
+<p>Garmin-Uhren mit Connect IQ 3.2 oder neuer und einem Farbbildschirm ab 260 Pixeln:</p>
+<ul>
+<li><strong>Fenix</strong> 6 Pro, 6X Pro, 7, 7 Pro, 7X, 8, 9 und Fenix E</li>
+<li><strong>Epix</strong> 2 und Epix Pro</li>
+<li><strong>Forerunner</strong> 165, 170, 255, 265, 570, 955, 965 und 970</li>
+<li><strong>Venu</strong>, Venu 2, 2 Plus, 3, 3S, 4 und X1</li>
+<li><strong>Vivoactive</strong> 4, 5 und 6</li>
+<li><strong>MARQ</strong> Gen 2 und Gen 3, <strong>Enduro</strong> 3 und 4, <strong>Descent</strong> Mk2, Mk3 und G2, <strong>D2</strong> Mach 1 und Mach 2</li>
+<li><strong>Instinct</strong> 3 AMOLED und Instinct Crossover AMOLED, <strong>Approach</strong> S70 und S72</li>
+</ul>
+<p>Getestet auf einer echten Epix 2 und Fenix 6 Pro. Im Connect IQ Store siehst du, ob dein Modell unterstützt wird.</p>
+
+{% include faq.html %}
+
+<h2>Bereit?</h2>
+{% include garmin-cta.html %}

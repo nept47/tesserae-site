@@ -1,0 +1,68 @@
+---
+lang: el
+ref: garmin
+kicker: Ρολόι Garmin
+title: "Κάρτες πόντων στο ρολόι Garmin σας · Tesserae"
+description: "Δείξτε τις κάρτες πόντων στο ρολόι Garmin και σκανάρετέ τες στο ταμείο, με το κινητό στην τσέπη ή στο σπίτι. Δωρεάν εφαρμογή Connect IQ."
+h1: Οι κάρτες πόντων σας στο ρολόι Garmin
+lead: "Αφήστε το κινητό στην τσέπη, ή στο σπίτι. Το Tesserae στέλνει τις κάρτες πόντων σας στο ρολόι Garmin, και το ταμείο σκανάρει το barcode κατευθείαν από τον καρπό σας."
+faq:
+  - h: Ερωτήσεις
+    items:
+      - id: till
+        q: Μπορεί όντως ένα ταμείο να σκανάρει την οθόνη ενός ρολογιού;
+        a: >-
+          <p>Ναι. Ταμεία έχουν σκανάρει το Tesserae σε ένα Epix 2. Το ρολόι δείχνει το barcode μαύρο σε λευκό, στη μέγιστη φωτεινότητα. Κρατήστε το επίπεδο, κοντά στον σαρωτή. Αν ένας σαρωτής δεν το διαβάσει, ο αριθμός είναι ακριβώς από κάτω για να τον πληκτρολογήσει ο ταμίας.</p>
+      - id: phone
+        q: Χρειάζομαι το κινητό στο ταμείο;
+        a: >-
+          <p>Όχι. Χρειάζεστε ένα κινητό Android με το Tesserae και το Garmin Connect για να στείλετε τις κάρτες. Μετά μένουν στο ρολόι και δουλεύουν με το κινητό κλειστό ή στο σπίτι.</p>
+      - id: cost
+        q: Κοστίζει κάτι;
+        a: >-
+          <p>Όχι. Η εφαρμογή του ρολογιού και του κινητού είναι δωρεάν, χωρίς διαφημίσεις. Το Tesserae δουλεύει χωρίς λογαριασμό στο κινητό, και η αποστολή στο ρολόι δεν χρειάζεται λογαριασμό.</p>
+      - id: other-watches
+        q: Υπάρχει εφαρμογή για Apple Watch ή Wear OS;
+        a: >-
+          <p>Όχι. Το Tesserae είναι για κινητά Android και ρολόγια Garmin.</p>
+---
+{% assign t = site.data.i18n[page.lang] %}
+<h1>{{ page.h1 }}</h1>
+<p class="lead">{{ page.lead }}</p>
+{% include garmin-cta.html %}
+{% include garmin-watch.html %}
+
+<h2>Πώς λειτουργεί</h2>
+<ol>
+<li>Εγκαταστήστε το Tesserae στο κινητό Android και προσθέστε τις κάρτες σας.</li>
+<li>Εγκαταστήστε τη δωρεάν εφαρμογή <strong>Tesserae</strong> στο ρολόι από το Connect IQ Store, μέσα από την εφαρμογή Garmin Connect.</li>
+<li>Στο Tesserae στο κινητό, πατήστε <strong>Ρυθμίσεις</strong> › <strong>Αποστολή στο ρολόι Garmin</strong> και διαλέξτε <strong>Καρφιτσωμένες κάρτες</strong> ή <strong>Όλες οι κάρτες</strong>.</li>
+</ol>
+<p>Στο ταμείο, ανοίξτε το Tesserae στο ρολόι και διαλέξτε μια κάρτα. Το barcode γεμίζει την οθόνη, με το όνομα της κάρτας από πάνω και τον αριθμό από κάτω. Πάνω και κάτω πηγαίνετε στην επόμενη κάρτα.</p>
+
+<h2>Τι κερδίζετε</h2>
+<ul>
+<li><strong>Χωρίς κινητό στο ταμείο.</strong> Έως 50 κάρτες αποθηκεύονται στο ίδιο το ρολόι.</li>
+<li><strong>Πάντα ενημερωμένες.</strong> Αφού τις στείλετε μία φορά, το Tesserae τις ξαναστέλνει μόνο του όποτε αλλάζουν, όσο είναι ανοιχτό στο κινητό.</li>
+<li><strong>Η δική σας σειρά.</strong> Οι καρφιτσωμένες κάρτες έρχονται πρώτες, με τη σειρά που τους δώσατε. Με το Όλες οι κάρτες ακολουθούν όσες χρησιμοποιείτε πιο συχνά.</li>
+<li><strong>Χωρίς λογαριασμό, χωρίς διακομιστή.</strong> Οι κάρτες πηγαίνουν από το κινητό στο ρολόι μέσω Bluetooth, μέσα από το Garmin Connect.</li>
+<li><strong>Τα συνηθισμένα barcode.</strong> Το ρολόι σχεδιάζει κωδικούς EAN-13, EAN-8, UPC-A, Code 128 και QR. Για άλλους τύπους, ή για ένα barcode πολύ μακρύ για την οθόνη, δείχνει τον αριθμό για πληκτρολόγηση.</li>
+</ul>
+
+<h2>Ποια ρολόγια</h2>
+<p>Ρολόγια Garmin με Connect IQ 3.2 ή νεότερο και έγχρωμη οθόνη 260 pixel ή μεγαλύτερη:</p>
+<ul>
+<li><strong>Fenix</strong> 6 Pro, 6X Pro, 7, 7 Pro, 7X, 8, 9 και Fenix E</li>
+<li><strong>Epix</strong> 2 και Epix Pro</li>
+<li><strong>Forerunner</strong> 165, 170, 255, 265, 570, 955, 965 και 970</li>
+<li><strong>Venu</strong>, Venu 2, 2 Plus, 3, 3S, 4 και X1</li>
+<li><strong>Vivoactive</strong> 4, 5 και 6</li>
+<li><strong>MARQ</strong> Gen 2 και Gen 3, <strong>Enduro</strong> 3 και 4, <strong>Descent</strong> Mk2, Mk3 και G2, <strong>D2</strong> Mach 1 και Mach 2</li>
+<li><strong>Instinct</strong> 3 AMOLED και Instinct Crossover AMOLED, <strong>Approach</strong> S70 και S72</li>
+</ul>
+<p>Δοκιμασμένο σε πραγματικό Epix 2 και Fenix 6 Pro. Το Connect IQ Store δείχνει αν υποστηρίζεται το μοντέλο σας.</p>
+
+{% include faq.html %}
+
+<h2>Έτοιμοι;</h2>
+{% include garmin-cta.html %}

@@ -1,0 +1,68 @@
+---
+lang: es
+ref: garmin
+kicker: Reloj Garmin
+title: "Tus tarjetas de fidelidad en tu reloj Garmin · Tesserae"
+description: "Lleva tus tarjetas de fidelidad en tu reloj Garmin y que las escaneen en caja, con el móvil en el bolsillo o en casa. App gratuita de Connect IQ."
+h1: Tus tarjetas de fidelidad en tu reloj Garmin
+lead: "Deja el móvil en el bolsillo, o en casa. Tesserae envía tus tarjetas de fidelidad a tu reloj Garmin, y en caja escanean el código de barras directamente en tu muñeca."
+faq:
+  - h: Preguntas
+    items:
+      - id: till
+        q: ¿De verdad se puede escanear la pantalla de un reloj en caja?
+        a: >-
+          <p>Sí. Las cajas han escaneado Tesserae en un Epix 2. El reloj muestra el código negro sobre blanco, al máximo brillo. Sujétalo plano y cerca del lector. Si un lector no lo lee, el número está justo debajo para que lo tecleen en caja.</p>
+      - id: phone
+        q: ¿Necesito el móvil en caja?
+        a: >-
+          <p>No. Necesitas un móvil Android con Tesserae y Garmin Connect para enviar las tarjetas. Después quedan guardadas en el reloj y funcionan con el móvil apagado o en casa.</p>
+      - id: cost
+        q: ¿Cuesta algo?
+        a: >-
+          <p>No. La app del reloj y la del móvil son gratis, sin anuncios. Tesserae funciona sin cuenta en el móvil, y enviar las tarjetas al reloj tampoco la necesita.</p>
+      - id: other-watches
+        q: ¿Hay app para Apple Watch o Wear OS?
+        a: >-
+          <p>No. Tesserae es para móviles Android y relojes Garmin.</p>
+---
+{% assign t = site.data.i18n[page.lang] %}
+<h1>{{ page.h1 }}</h1>
+<p class="lead">{{ page.lead }}</p>
+{% include garmin-cta.html %}
+{% include garmin-watch.html %}
+
+<h2>Cómo funciona</h2>
+<ol>
+<li>Instala Tesserae en tu móvil Android y añade tus tarjetas.</li>
+<li>Instala la app gratuita <strong>Tesserae</strong> en tu reloj desde la Connect IQ Store, en la app Garmin Connect.</li>
+<li>En Tesserae, en el móvil, ve a <strong>Ajustes</strong> › <strong>Enviar al reloj Garmin</strong> y elige <strong>Tarjetas fijadas</strong> o <strong>Todas las tarjetas</strong>.</li>
+</ol>
+<p>En caja, abre Tesserae en el reloj y elige una tarjeta. Su código de barras llena la pantalla, con el nombre de la tarjeta arriba y el número debajo. Arriba y abajo pasan a la siguiente tarjeta.</p>
+
+<h2>Qué te da</h2>
+<ul>
+<li><strong>Sin móvil en caja.</strong> Se guardan hasta 50 tarjetas en el propio reloj.</li>
+<li><strong>Siempre al día.</strong> Después del primer envío, Tesserae las vuelve a enviar solo cada vez que cambian, mientras está abierto en el móvil.</li>
+<li><strong>Tu orden.</strong> Tus tarjetas fijadas van primero, en el orden que les diste. Con Todas las tarjetas, siguen las que más usas.</li>
+<li><strong>Sin cuenta ni servidor.</strong> Las tarjetas van del móvil al reloj por Bluetooth, a través de Garmin Connect.</li>
+<li><strong>Los códigos de barras habituales.</strong> El reloj dibuja códigos EAN-13, EAN-8, UPC-A, Code 128 y QR. Para otros tipos, o un código demasiado largo para la pantalla, muestra el número para teclearlo.</li>
+</ul>
+
+<h2>Qué relojes</h2>
+<p>Relojes Garmin con Connect IQ 3.2 o posterior y pantalla a color de 260 píxeles o más:</p>
+<ul>
+<li><strong>Fenix</strong> 6 Pro, 6X Pro, 7, 7 Pro, 7X, 8, 9 y Fenix E</li>
+<li><strong>Epix</strong> 2 y Epix Pro</li>
+<li><strong>Forerunner</strong> 165, 170, 255, 265, 570, 955, 965 y 970</li>
+<li><strong>Venu</strong>, Venu 2, 2 Plus, 3, 3S, 4 y X1</li>
+<li><strong>Vivoactive</strong> 4, 5 y 6</li>
+<li><strong>MARQ</strong> Gen 2 y Gen 3, <strong>Enduro</strong> 3 y 4, <strong>Descent</strong> Mk2, Mk3 y G2, <strong>D2</strong> Mach 1 y Mach 2</li>
+<li><strong>Instinct</strong> 3 AMOLED y Instinct Crossover AMOLED, <strong>Approach</strong> S70 y S72</li>
+</ul>
+<p>Probado en un Epix 2 y un Fenix 6 Pro reales. La Connect IQ Store indica si tu modelo es compatible.</p>
+
+{% include faq.html %}
+
+<h2>¿Lo pruebas?</h2>
+{% include garmin-cta.html %}

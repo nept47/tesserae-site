@@ -1,0 +1,68 @@
+---
+lang: it
+ref: garmin
+kicker: Orologio Garmin
+title: "Carte fedeltà sul tuo orologio Garmin · Tesserae"
+description: "Mostra le carte fedeltà sul tuo orologio Garmin e falle scansionare in cassa, con il telefono in tasca o a casa. App Connect IQ gratuita."
+h1: Le tue carte fedeltà sul tuo orologio Garmin
+lead: "Lascia il telefono in tasca, o a casa. Tesserae manda le tue carte fedeltà all’orologio Garmin, e in cassa scansionano il codice a barre direttamente dal polso."
+faq:
+  - h: Domande
+    items:
+      - id: till
+        q: La cassa riesce davvero a leggere lo schermo di un orologio?
+        a: >-
+          <p>Sì. Le casse hanno letto Tesserae su un Epix 2. L’orologio mostra il codice nero su bianco alla massima luminosità. Tienilo piatto, vicino al lettore. Se un lettore non lo legge, il numero è subito sotto, così in cassa possono digitarlo.</p>
+      - id: phone
+        q: Mi serve il telefono in cassa?
+        a: >-
+          <p>No. Ti serve un telefono Android con Tesserae e Garmin Connect per inviare le carte. Poi restano sull’orologio e funzionano anche con il telefono spento o a casa.</p>
+      - id: cost
+        q: Costa qualcosa?
+        a: >-
+          <p>No. L’app per l’orologio e quella per il telefono sono gratis, senza pubblicità. Tesserae funziona senza account sul telefono, e per inviare le carte all’orologio non serve neanche lì.</p>
+      - id: other-watches
+        q: Esiste un’app per Apple Watch o Wear OS?
+        a: >-
+          <p>No. Tesserae è per telefoni Android e orologi Garmin.</p>
+---
+{% assign t = site.data.i18n[page.lang] %}
+<h1>{{ page.h1 }}</h1>
+<p class="lead">{{ page.lead }}</p>
+{% include garmin-cta.html %}
+{% include garmin-watch.html %}
+
+<h2>Come funziona</h2>
+<ol>
+<li>Installa Tesserae sul telefono Android e aggiungi le tue carte.</li>
+<li>Installa l’app gratuita <strong>Tesserae</strong> sull’orologio dal Connect IQ Store, nell’app Garmin Connect.</li>
+<li>In Tesserae sul telefono vai in <strong>Impostazioni</strong> › <strong>Invia all’orologio Garmin</strong> e scegli <strong>Carte fissate</strong> o <strong>Tutte le carte</strong>.</li>
+</ol>
+<p>In cassa apri Tesserae sull’orologio e scegli una carta. Il codice a barre riempie lo schermo, con il nome della carta sopra e il numero sotto. Su e giù passano alla carta successiva.</p>
+
+<h2>Cosa ottieni</h2>
+<ul>
+<li><strong>Niente telefono in cassa.</strong> Fino a 50 carte restano salvate sull’orologio.</li>
+<li><strong>Sempre aggiornate.</strong> Dopo il primo invio, Tesserae le rimanda da solo ogni volta che cambiano, finché è aperto sul telefono.</li>
+<li><strong>Il tuo ordine.</strong> Le carte fissate vengono prima, nell’ordine che hai scelto. Con Tutte le carte seguono quelle che usi di più.</li>
+<li><strong>Niente account, niente server.</strong> Le carte passano dal telefono all’orologio via Bluetooth, tramite Garmin Connect.</li>
+<li><strong>I codici a barre più comuni.</strong> L’orologio disegna codici EAN-13, EAN-8, UPC-A, Code 128 e QR. Per altri tipi, o un codice troppo lungo per lo schermo, mostra il numero da digitare.</li>
+</ul>
+
+<h2>Quali orologi</h2>
+<p>Gli orologi Garmin con Connect IQ 3.2 o successivo e uno schermo a colori da 260 pixel in su:</p>
+<ul>
+<li><strong>Fenix</strong> 6 Pro, 6X Pro, 7, 7 Pro, 7X, 8, 9 e Fenix E</li>
+<li><strong>Epix</strong> 2 e Epix Pro</li>
+<li><strong>Forerunner</strong> 165, 170, 255, 265, 570, 955, 965 e 970</li>
+<li><strong>Venu</strong>, Venu 2, 2 Plus, 3, 3S, 4 e X1</li>
+<li><strong>Vivoactive</strong> 4, 5 e 6</li>
+<li><strong>MARQ</strong> Gen 2 e Gen 3, <strong>Enduro</strong> 3 e 4, <strong>Descent</strong> Mk2, Mk3 e G2, <strong>D2</strong> Mach 1 e Mach 2</li>
+<li><strong>Instinct</strong> 3 AMOLED e Instinct Crossover AMOLED, <strong>Approach</strong> S70 e S72</li>
+</ul>
+<p>Provato su un Epix 2 e un Fenix 6 Pro veri. Il Connect IQ Store indica se il tuo modello è supportato.</p>
+
+{% include faq.html %}
+
+<h2>Pronto a provarlo?</h2>
+{% include garmin-cta.html %}
